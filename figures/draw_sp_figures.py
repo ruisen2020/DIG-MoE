@@ -24,7 +24,7 @@ from pathlib import Path
 from collections import defaultdict
 
 OUT = Path(__file__).parent
-DATA = Path(__file__).parent.parent / '.jbeval'
+DATA = Path(__file__).parent.parent / 'results'
 
 plt.rcParams.update({
     'font.family': 'serif',
