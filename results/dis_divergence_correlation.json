@@ -1,0 +1,1162 @@
+[
+  {
+    "dataset": "ReLink",
+    "source": "safe",
+    "target": "apache",
+    "DIS": 0.53671875,
+    "weight": 0.46328125,
+    "MMD": 0.011577725410461426,
+    "Wasserstein": 0.07940883920754697,
+    "A_distance": 0.9391304347826086
+  },
+  {
+    "dataset": "ReLink",
+    "source": "zxing",
+    "target": "apache",
+    "DIS": 0.8152794292508918,
+    "weight": 0.1847205707491082,
+    "MMD": 0.016186237335205078,
+    "Wasserstein": 0.09665328436192432,
+    "A_distance": 1.1543123543123546
+  },
+  {
+    "dataset": "ReLink",
+    "source": "apache",
+    "target": "safe",
+    "DIS": 0.58984375,
+    "weight": 0.41015625,
+    "MMD": 0.011577606201171875,
+    "Wasserstein": 0.07940883920754697,
+    "A_distance": 0.8616600790513838
+  },
+  {
+    "dataset": "ReLink",
+    "source": "zxing",
+    "target": "safe",
+    "DIS": 0.43671875,
+    "weight": 0.56328125,
+    "MMD": 0.0006986856460571289,
+    "Wasserstein": 0.024440019445434277,
+    "A_distance": 0.5090909090909093
+  },
+  {
+    "dataset": "ReLink",
+    "source": "apache",
+    "target": "zxing",
+    "DIS": 0.7710463733650416,
+    "weight": 0.22895362663495844,
+    "MMD": 0.01618647575378418,
+    "Wasserstein": 0.09665328436192432,
+    "A_distance": 1.2055944055944052
+  },
+  {
+    "dataset": "ReLink",
+    "source": "safe",
+    "target": "zxing",
+    "DIS": 0.39453125,
+    "weight": 0.60546875,
+    "MMD": 0.0006986856460571289,
+    "Wasserstein": 0.024440019445434277,
+    "A_distance": 0.7462450592885372
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "jdt",
+    "target": "equinox",
+    "DIS": 0.9546111111111111,
+    "weight": 0.05,
+    "MMD": 0.009105086326599121,
+    "Wasserstein": 0.05933112873479773,
+    "A_distance": 1.4100000000000001
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "lucene",
+    "target": "equinox",
+    "DIS": 0.9857222222222222,
+    "weight": 0.05,
+    "MMD": 0.0034186840057373047,
+    "Wasserstein": 0.03679465660485561,
+    "A_distance": 1.7999999999999998
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "mylyn",
+    "target": "equinox",
+    "DIS": 0.9404999999999999,
+    "weight": 0.05950000000000011,
+    "MMD": 0.00728452205657959,
+    "Wasserstein": 0.04515409952447749,
+    "A_distance": 1.5199999999999996
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "pde",
+    "target": "equinox",
+    "DIS": 0.9272777777777778,
+    "weight": 0.07272222222222224,
+    "MMD": 0.003004312515258789,
+    "Wasserstein": 0.03557779111771362,
+    "A_distance": 1.65
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "equinox",
+    "target": "jdt",
+    "DIS": 0.9561111111111111,
+    "weight": 0.05,
+    "MMD": 0.009104728698730469,
+    "Wasserstein": 0.05933112873479773,
+    "A_distance": 1.4599999999999995
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "lucene",
+    "target": "jdt",
+    "DIS": 0.840777777777778,
+    "weight": 0.15922222222222204,
+    "MMD": 0.005333662033081055,
+    "Wasserstein": 0.045193389112741886,
+    "A_distance": 1.3399999999999999
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "mylyn",
+    "target": "jdt",
+    "DIS": 0.8623888888888889,
+    "weight": 0.13761111111111113,
+    "MMD": 0.0056993961334228516,
+    "Wasserstein": 0.040414961051969754,
+    "A_distance": 1.4199999999999995
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "pde",
+    "target": "jdt",
+    "DIS": 0.6721111111111111,
+    "weight": 0.3278888888888889,
+    "MMD": 0.00487828254699707,
+    "Wasserstein": 0.04218002599984315,
+    "A_distance": 1.2299999999999995
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "equinox",
+    "target": "lucene",
+    "DIS": 0.9640555555555554,
+    "weight": 0.05,
+    "MMD": 0.003419041633605957,
+    "Wasserstein": 0.03679465660485561,
+    "A_distance": 1.6
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "jdt",
+    "target": "lucene",
+    "DIS": 0.8194999999999999,
+    "weight": 0.1805000000000001,
+    "MMD": 0.005334019660949707,
+    "Wasserstein": 0.045193389112741886,
+    "A_distance": 1.3399999999999999
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "mylyn",
+    "target": "lucene",
+    "DIS": 0.6999444444444445,
+    "weight": 0.3000555555555555,
+    "MMD": 0.0034247636795043945,
+    "Wasserstein": 0.03403336810251091,
+    "A_distance": 1.1699999999999995
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "pde",
+    "target": "lucene",
+    "DIS": 0.7761666666666666,
+    "weight": 0.22383333333333344,
+    "MMD": 0.000664830207824707,
+    "Wasserstein": 0.014053480889317526,
+    "A_distance": 1.2299999999999995
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "equinox",
+    "target": "mylyn",
+    "DIS": 0.9282222222222222,
+    "weight": 0.07177777777777783,
+    "MMD": 0.007284879684448242,
+    "Wasserstein": 0.04515409952447749,
+    "A_distance": 1.4599999999999995
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "jdt",
+    "target": "mylyn",
+    "DIS": 0.8341666666666667,
+    "weight": 0.16583333333333328,
+    "MMD": 0.005699753761291504,
+    "Wasserstein": 0.040414961051969754,
+    "A_distance": 1.38
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "lucene",
+    "target": "mylyn",
+    "DIS": 0.6859999999999999,
+    "weight": 0.31400000000000006,
+    "MMD": 0.003425002098083496,
+    "Wasserstein": 0.03403336810251091,
+    "A_distance": 1.0899999999999999
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "pde",
+    "target": "mylyn",
+    "DIS": 0.7516666666666666,
+    "weight": 0.2483333333333334,
+    "MMD": 0.004242062568664551,
+    "Wasserstein": 0.03425293798789584,
+    "A_distance": 1.21
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "equinox",
+    "target": "pde",
+    "DIS": 0.9222777777777779,
+    "weight": 0.07772222222222214,
+    "MMD": 0.0030040740966796875,
+    "Wasserstein": 0.03557779111771362,
+    "A_distance": 1.2799999999999998
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "jdt",
+    "target": "pde",
+    "DIS": 0.6231666666666666,
+    "weight": 0.37683333333333335,
+    "MMD": 0.004878044128417969,
+    "Wasserstein": 0.04218002599984315,
+    "A_distance": 1.1900000000000004
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "lucene",
+    "target": "pde",
+    "DIS": 0.7714444444444444,
+    "weight": 0.22855555555555562,
+    "MMD": 0.000664830207824707,
+    "Wasserstein": 0.014053480889317526,
+    "A_distance": 1.29
+  },
+  {
+    "dataset": "AEEEM",
+    "source": "mylyn",
+    "target": "pde",
+    "DIS": 0.7663888888888889,
+    "weight": 0.2336111111111111,
+    "MMD": 0.0042411088943481445,
+    "Wasserstein": 0.03425293798789584,
+    "A_distance": 1.37
+  },
+  {
+    "dataset": "JIRA",
+    "source": "derby-10.2.1.6",
+    "target": "activemq-5.2.0",
+    "DIS": 0.9216111111111112,
+    "weight": 0.07838888888888884,
+    "MMD": 0.019503474235534668,
+    "Wasserstein": 0.07551451684730134,
+    "A_distance": 1.7799999999999998
+  },
+  {
+    "dataset": "JIRA",
+    "source": "groovy-1_5_7",
+    "target": "activemq-5.2.0",
+    "DIS": 0.3893888888888889,
+    "weight": 0.6106111111111111,
+    "MMD": 0.0007939338684082031,
+    "Wasserstein": 0.018301740141379575,
+    "A_distance": 0.56
+  },
+  {
+    "dataset": "JIRA",
+    "source": "hbase-0.94.0",
+    "target": "activemq-5.2.0",
+    "DIS": 0.8800555555555555,
+    "weight": 0.11994444444444452,
+    "MMD": 0.014899015426635742,
+    "Wasserstein": 0.06730671025081757,
+    "A_distance": 1.6600000000000001
+  },
+  {
+    "dataset": "JIRA",
+    "source": "hive-0.9.0",
+    "target": "activemq-5.2.0",
+    "DIS": 0.38599999999999995,
+    "weight": 0.6140000000000001,
+    "MMD": 0.0007991790771484375,
+    "Wasserstein": 0.01923798008520669,
+    "A_distance": 0.5800000000000005
+  },
+  {
+    "dataset": "JIRA",
+    "source": "jruby-1.1",
+    "target": "activemq-5.2.0",
+    "DIS": 0.7266666666666666,
+    "weight": 0.27333333333333343,
+    "MMD": 0.005294442176818848,
+    "Wasserstein": 0.041984301674622776,
+    "A_distance": 1.0200000000000005
+  },
+  {
+    "dataset": "JIRA",
+    "source": "wicket-1.3.0.a-1",
+    "target": "activemq-5.2.0",
+    "DIS": 0.9842222222222222,
+    "weight": 0.05,
+    "MMD": 0.010098695755004883,
+    "Wasserstein": 0.06216252266997748,
+    "A_distance": 1.79
+  },
+  {
+    "dataset": "JIRA",
+    "source": "activemq-5.2.0",
+    "target": "derby-10.2.1.6",
+    "DIS": 0.9522777777777776,
+    "weight": 0.05,
+    "MMD": 0.01950252056121826,
+    "Wasserstein": 0.07551451684730134,
+    "A_distance": 1.9
+  },
+  {
+    "dataset": "JIRA",
+    "source": "groovy-1_5_7",
+    "target": "derby-10.2.1.6",
+    "DIS": 0.8341111111111111,
+    "weight": 0.16588888888888886,
+    "MMD": 0.013965010643005371,
+    "Wasserstein": 0.06487555407792735,
+    "A_distance": 1.44
+  },
+  {
+    "dataset": "JIRA",
+    "source": "hbase-0.94.0",
+    "target": "derby-10.2.1.6",
+    "DIS": 0.5634444444444444,
+    "weight": 0.4365555555555556,
+    "MMD": 0.0015932321548461914,
+    "Wasserstein": 0.02624372203458411,
+    "A_distance": 0.73
+  },
+  {
+    "dataset": "JIRA",
+    "source": "hive-0.9.0",
+    "target": "derby-10.2.1.6",
+    "DIS": 0.851388888888889,
+    "weight": 0.14861111111111103,
+    "MMD": 0.01346743106842041,
+    "Wasserstein": 0.06304096119412175,
+    "A_distance": 1.5499999999999998
+  },
+  {
+    "dataset": "JIRA",
+    "source": "jruby-1.1",
+    "target": "derby-10.2.1.6",
+    "DIS": 0.7214444444444444,
+    "weight": 0.27855555555555556,
+    "MMD": 0.0057991743087768555,
+    "Wasserstein": 0.044363047133627764,
+    "A_distance": 1.04
+  },
+  {
+    "dataset": "JIRA",
+    "source": "wicket-1.3.0.a-1",
+    "target": "derby-10.2.1.6",
+    "DIS": 0.9227777777777776,
+    "weight": 0.07722222222222241,
+    "MMD": 0.010518670082092285,
+    "Wasserstein": 0.056749219873132806,
+    "A_distance": 1.65
+  },
+  {
+    "dataset": "JIRA",
+    "source": "activemq-5.2.0",
+    "target": "groovy-1_5_7",
+    "DIS": 0.3732777777777777,
+    "weight": 0.6267222222222223,
+    "MMD": 0.0007939338684082031,
+    "Wasserstein": 0.018301740141379575,
+    "A_distance": 0.41999999999999993
+  },
+  {
+    "dataset": "JIRA",
+    "source": "derby-10.2.1.6",
+    "target": "groovy-1_5_7",
+    "DIS": 0.8457777777777779,
+    "weight": 0.15422222222222215,
+    "MMD": 0.013964533805847168,
+    "Wasserstein": 0.06487555407792735,
+    "A_distance": 1.5499999999999998
+  },
+  {
+    "dataset": "JIRA",
+    "source": "hbase-0.94.0",
+    "target": "groovy-1_5_7",
+    "DIS": 0.798611111111111,
+    "weight": 0.20138888888888895,
+    "MMD": 0.01092231273651123,
+    "Wasserstein": 0.058700993518079295,
+    "A_distance": 1.2400000000000007
+  },
+  {
+    "dataset": "JIRA",
+    "source": "hive-0.9.0",
+    "target": "groovy-1_5_7",
+    "DIS": 0.2301111111111111,
+    "weight": 0.7698888888888888,
+    "MMD": 0.00024056434631347656,
+    "Wasserstein": 0.011359344639667736,
+    "A_distance": 0.3799999999999999
+  },
+  {
+    "dataset": "JIRA",
+    "source": "jruby-1.1",
+    "target": "groovy-1_5_7",
+    "DIS": 0.5319444444444443,
+    "weight": 0.46805555555555567,
+    "MMD": 0.002466559410095215,
+    "Wasserstein": 0.029382859470905697,
+    "A_distance": 0.7800000000000002
+  },
+  {
+    "dataset": "JIRA",
+    "source": "wicket-1.3.0.a-1",
+    "target": "groovy-1_5_7",
+    "DIS": 0.9558333333333333,
+    "weight": 0.05,
+    "MMD": 0.007941484451293945,
+    "Wasserstein": 0.05924166724357964,
+    "A_distance": 1.7999999999999998
+  },
+  {
+    "dataset": "JIRA",
+    "source": "activemq-5.2.0",
+    "target": "hbase-0.94.0",
+    "DIS": 0.8833333333333332,
+    "weight": 0.11666666666666681,
+    "MMD": 0.014899253845214844,
+    "Wasserstein": 0.06730671025081757,
+    "A_distance": 1.7999999999999998
+  },
+  {
+    "dataset": "JIRA",
+    "source": "derby-10.2.1.6",
+    "target": "hbase-0.94.0",
+    "DIS": 0.5357222222222222,
+    "weight": 0.4642777777777778,
+    "MMD": 0.001593470573425293,
+    "Wasserstein": 0.02624372203458411,
+    "A_distance": 0.77
+  },
+  {
+    "dataset": "JIRA",
+    "source": "groovy-1_5_7",
+    "target": "hbase-0.94.0",
+    "DIS": 0.8047222222222222,
+    "weight": 0.19527777777777777,
+    "MMD": 0.010922431945800781,
+    "Wasserstein": 0.058700993518079295,
+    "A_distance": 1.3299999999999996
+  },
+  {
+    "dataset": "JIRA",
+    "source": "hive-0.9.0",
+    "target": "hbase-0.94.0",
+    "DIS": 0.7838888888888889,
+    "weight": 0.21611111111111114,
+    "MMD": 0.010011076927185059,
+    "Wasserstein": 0.05690401084067765,
+    "A_distance": 1.44
+  },
+  {
+    "dataset": "JIRA",
+    "source": "jruby-1.1",
+    "target": "hbase-0.94.0",
+    "DIS": 0.5146666666666666,
+    "weight": 0.4853333333333334,
+    "MMD": 0.003796815872192383,
+    "Wasserstein": 0.0367548092467307,
+    "A_distance": 0.8600000000000003
+  },
+  {
+    "dataset": "JIRA",
+    "source": "wicket-1.3.0.a-1",
+    "target": "hbase-0.94.0",
+    "DIS": 0.8812222222222221,
+    "weight": 0.11877777777777787,
+    "MMD": 0.006336212158203125,
+    "Wasserstein": 0.04317400191761538,
+    "A_distance": 1.4799999999999995
+  },
+  {
+    "dataset": "JIRA",
+    "source": "activemq-5.2.0",
+    "target": "hive-0.9.0",
+    "DIS": 0.3907222222222223,
+    "weight": 0.6092777777777777,
+    "MMD": 0.0008002519607543945,
+    "Wasserstein": 0.01923798008520669,
+    "A_distance": 0.6399999999999997
+  },
+  {
+    "dataset": "JIRA",
+    "source": "derby-10.2.1.6",
+    "target": "hive-0.9.0",
+    "DIS": 0.8238888888888889,
+    "weight": 0.1761111111111111,
+    "MMD": 0.013468742370605469,
+    "Wasserstein": 0.06304096119412175,
+    "A_distance": 1.54
+  },
+  {
+    "dataset": "JIRA",
+    "source": "groovy-1_5_7",
+    "target": "hive-0.9.0",
+    "DIS": 0.2633333333333333,
+    "weight": 0.7366666666666667,
+    "MMD": 0.00024044513702392578,
+    "Wasserstein": 0.011359344639667736,
+    "A_distance": 0.48
+  },
+  {
+    "dataset": "JIRA",
+    "source": "hbase-0.94.0",
+    "target": "hive-0.9.0",
+    "DIS": 0.7319444444444445,
+    "weight": 0.2680555555555555,
+    "MMD": 0.01001131534576416,
+    "Wasserstein": 0.05690401084067765,
+    "A_distance": 1.31
+  },
+  {
+    "dataset": "JIRA",
+    "source": "jruby-1.1",
+    "target": "hive-0.9.0",
+    "DIS": 0.5356666666666666,
+    "weight": 0.4643333333333334,
+    "MMD": 0.0025137662887573242,
+    "Wasserstein": 0.02951489449918185,
+    "A_distance": 0.8299999999999996
+  },
+  {
+    "dataset": "JIRA",
+    "source": "wicket-1.3.0.a-1",
+    "target": "hive-0.9.0",
+    "DIS": 0.9698333333333334,
+    "weight": 0.05,
+    "MMD": 0.00825357437133789,
+    "Wasserstein": 0.0592288309133675,
+    "A_distance": 1.7700000000000005
+  },
+  {
+    "dataset": "JIRA",
+    "source": "activemq-5.2.0",
+    "target": "jruby-1.1",
+    "DIS": 0.7565555555555555,
+    "weight": 0.24344444444444446,
+    "MMD": 0.0052950382232666016,
+    "Wasserstein": 0.041984301674622776,
+    "A_distance": 1.1399999999999997
+  },
+  {
+    "dataset": "JIRA",
+    "source": "derby-10.2.1.6",
+    "target": "jruby-1.1",
+    "DIS": 0.7014444444444444,
+    "weight": 0.2985555555555556,
+    "MMD": 0.005798816680908203,
+    "Wasserstein": 0.044363047133627764,
+    "A_distance": 1.08
+  },
+  {
+    "dataset": "JIRA",
+    "source": "groovy-1_5_7",
+    "target": "jruby-1.1",
+    "DIS": 0.5366666666666665,
+    "weight": 0.4633333333333335,
+    "MMD": 0.002466559410095215,
+    "Wasserstein": 0.029382859470905697,
+    "A_distance": 0.7999999999999998
+  },
+  {
+    "dataset": "JIRA",
+    "source": "hbase-0.94.0",
+    "target": "jruby-1.1",
+    "DIS": 0.5269999999999999,
+    "weight": 0.4730000000000001,
+    "MMD": 0.0037976503372192383,
+    "Wasserstein": 0.0367548092467307,
+    "A_distance": 0.7800000000000002
+  },
+  {
+    "dataset": "JIRA",
+    "source": "hive-0.9.0",
+    "target": "jruby-1.1",
+    "DIS": 0.5929444444444445,
+    "weight": 0.4070555555555555,
+    "MMD": 0.0025130510330200195,
+    "Wasserstein": 0.02951489449918185,
+    "A_distance": 0.71
+  },
+  {
+    "dataset": "JIRA",
+    "source": "wicket-1.3.0.a-1",
+    "target": "jruby-1.1",
+    "DIS": 0.8329444444444445,
+    "weight": 0.1670555555555555,
+    "MMD": 0.004187345504760742,
+    "Wasserstein": 0.04578024148995945,
+    "A_distance": 1.4099999999999993
+  },
+  {
+    "dataset": "JIRA",
+    "source": "activemq-5.2.0",
+    "target": "wicket-1.3.0.a-1",
+    "DIS": 0.9789444444444445,
+    "weight": 0.05,
+    "MMD": 0.010097384452819824,
+    "Wasserstein": 0.06216252266997748,
+    "A_distance": 1.9
+  },
+  {
+    "dataset": "JIRA",
+    "source": "derby-10.2.1.6",
+    "target": "wicket-1.3.0.a-1",
+    "DIS": 0.9105555555555555,
+    "weight": 0.08944444444444455,
+    "MMD": 0.010518908500671387,
+    "Wasserstein": 0.056749219873132806,
+    "A_distance": 1.69
+  },
+  {
+    "dataset": "JIRA",
+    "source": "groovy-1_5_7",
+    "target": "wicket-1.3.0.a-1",
+    "DIS": 0.9646111111111109,
+    "weight": 0.05,
+    "MMD": 0.007940888404846191,
+    "Wasserstein": 0.05924166724357964,
+    "A_distance": 1.8200000000000003
+  },
+  {
+    "dataset": "JIRA",
+    "source": "hbase-0.94.0",
+    "target": "wicket-1.3.0.a-1",
+    "DIS": 0.8697222222222221,
+    "weight": 0.13027777777777794,
+    "MMD": 0.0063364505767822266,
+    "Wasserstein": 0.04317400191761538,
+    "A_distance": 1.46
+  },
+  {
+    "dataset": "JIRA",
+    "source": "hive-0.9.0",
+    "target": "wicket-1.3.0.a-1",
+    "DIS": 0.9611666666666666,
+    "weight": 0.05,
+    "MMD": 0.008253216743469238,
+    "Wasserstein": 0.0592288309133675,
+    "A_distance": 1.79
+  },
+  {
+    "dataset": "JIRA",
+    "source": "jruby-1.1",
+    "target": "wicket-1.3.0.a-1",
+    "DIS": 0.8516666666666668,
+    "weight": 0.1483333333333332,
+    "MMD": 0.0041877031326293945,
+    "Wasserstein": 0.04578024148995945,
+    "A_distance": 1.4500000000000002
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "ivy-2.0",
+    "target": "ant-1.3",
+    "DIS": 0.30387143900657426,
+    "weight": 0.6961285609934258,
+    "MMD": 0.007226467132568359,
+    "Wasserstein": 0.0600504976676047,
+    "A_distance": 0.3839999999999999
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "jedit-4.1",
+    "target": "ant-1.3",
+    "DIS": 0.45215485756026297,
+    "weight": 0.547845142439737,
+    "MMD": 0.006412506103515625,
+    "Wasserstein": 0.06485010156168419,
+    "A_distance": 0.7840000000000003
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "log4j-1.0",
+    "target": "ant-1.3",
+    "DIS": 0.8176771365960557,
+    "weight": 0.18232286340394432,
+    "MMD": 0.045061469078063965,
+    "Wasserstein": 0.14016669382403887,
+    "A_distance": 1.3439999999999999
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "synapse-1.2",
+    "target": "ant-1.3",
+    "DIS": 0.48604821037253476,
+    "weight": 0.5139517896274652,
+    "MMD": 0.008395791053771973,
+    "Wasserstein": 0.06585718203022521,
+    "A_distance": 0.7999999999999998
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "tomcat",
+    "target": "ant-1.3",
+    "DIS": 0.479035792549306,
+    "weight": 0.5209642074506939,
+    "MMD": 0.009740471839904785,
+    "Wasserstein": 0.06289611985051834,
+    "A_distance": 0.7360000000000002
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "xalan-2.4",
+    "target": "ant-1.3",
+    "DIS": 0.5009495982468956,
+    "weight": 0.49905040175310444,
+    "MMD": 0.012695908546447754,
+    "Wasserstein": 0.08259691655411688,
+    "A_distance": 0.7359999999999998
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "ant-1.3",
+    "target": "ivy-2.0",
+    "DIS": 0.2544923301680058,
+    "weight": 0.7455076698319942,
+    "MMD": 0.007226467132568359,
+    "Wasserstein": 0.0600504976676047,
+    "A_distance": 0.4800000000000004
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "jedit-4.1",
+    "target": "ivy-2.0",
+    "DIS": 0.45997222222222217,
+    "weight": 0.5400277777777778,
+    "MMD": 0.008643031120300293,
+    "Wasserstein": 0.0714313408386842,
+    "A_distance": 0.73
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "log4j-1.0",
+    "target": "ivy-2.0",
+    "DIS": 0.783125,
+    "weight": 0.21687500000000004,
+    "MMD": 0.024082064628601074,
+    "Wasserstein": 0.10977440132697373,
+    "A_distance": 1.1259259259259262
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "synapse-1.2",
+    "target": "ivy-2.0",
+    "DIS": 0.4618333333333333,
+    "weight": 0.5381666666666667,
+    "MMD": 0.0008815526962280273,
+    "Wasserstein": 0.032125212927100306,
+    "A_distance": 0.6399999999999997
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "tomcat",
+    "target": "ivy-2.0",
+    "DIS": 0.5416666666666667,
+    "weight": 0.45833333333333326,
+    "MMD": 0.0008172988891601562,
+    "Wasserstein": 0.020455865000717326,
+    "A_distance": 0.7599999999999998
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "xalan-2.4",
+    "target": "ivy-2.0",
+    "DIS": 0.4688055555555556,
+    "weight": 0.5311944444444444,
+    "MMD": 0.011995553970336914,
+    "Wasserstein": 0.08561666811694421,
+    "A_distance": 0.79
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "ant-1.3",
+    "target": "jedit-4.1",
+    "DIS": 0.4553688823959095,
+    "weight": 0.5446311176040906,
+    "MMD": 0.006412506103515625,
+    "Wasserstein": 0.06485010156168419,
+    "A_distance": 0.9760000000000004
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "ivy-2.0",
+    "target": "jedit-4.1",
+    "DIS": 0.4932777777777778,
+    "weight": 0.5067222222222222,
+    "MMD": 0.008643269538879395,
+    "Wasserstein": 0.0714313408386842,
+    "A_distance": 0.7399999999999998
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "log4j-1.0",
+    "target": "jedit-4.1",
+    "DIS": 0.66175,
+    "weight": 0.33825000000000005,
+    "MMD": 0.026125431060791016,
+    "Wasserstein": 0.11311758152619754,
+    "A_distance": 0.9925925925925925
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "synapse-1.2",
+    "target": "jedit-4.1",
+    "DIS": 0.5671666666666666,
+    "weight": 0.4328333333333334,
+    "MMD": 0.008918046951293945,
+    "Wasserstein": 0.06945424136040666,
+    "A_distance": 0.9500000000000002
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "tomcat",
+    "target": "jedit-4.1",
+    "DIS": 0.5850555555555557,
+    "weight": 0.41494444444444434,
+    "MMD": 0.009540081024169922,
+    "Wasserstein": 0.07310100032226129,
+    "A_distance": 0.8700000000000001
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "xalan-2.4",
+    "target": "jedit-4.1",
+    "DIS": 0.3241666666666667,
+    "weight": 0.6758333333333333,
+    "MMD": 0.002005457878112793,
+    "Wasserstein": 0.035128538685627875,
+    "A_distance": 0.3999999999999999
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "ant-1.3",
+    "target": "log4j-1.0",
+    "DIS": 0.8280496712929144,
+    "weight": 0.1719503287070856,
+    "MMD": 0.045061588287353516,
+    "Wasserstein": 0.14016669382403887,
+    "A_distance": 1.3280000000000003
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "ivy-2.0",
+    "target": "log4j-1.0",
+    "DIS": 0.7569999999999999,
+    "weight": 0.2430000000000001,
+    "MMD": 0.024081945419311523,
+    "Wasserstein": 0.10977440132697373,
+    "A_distance": 1.1259259259259258
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "jedit-4.1",
+    "target": "log4j-1.0",
+    "DIS": 0.69375,
+    "weight": 0.30625,
+    "MMD": 0.026125431060791016,
+    "Wasserstein": 0.11311758152619754,
+    "A_distance": 1.0518518518518518
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "synapse-1.2",
+    "target": "log4j-1.0",
+    "DIS": 0.8386250000000001,
+    "weight": 0.16137499999999994,
+    "MMD": 0.024851202964782715,
+    "Wasserstein": 0.10918798378307193,
+    "A_distance": 1.1851851851851851
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "tomcat",
+    "target": "log4j-1.0",
+    "DIS": 0.75775,
+    "weight": 0.24224999999999997,
+    "MMD": 0.02036452293395996,
+    "Wasserstein": 0.10746763168713586,
+    "A_distance": 0.9925925925925925
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "xalan-2.4",
+    "target": "log4j-1.0",
+    "DIS": 0.6083750000000001,
+    "weight": 0.3916249999999999,
+    "MMD": 0.020873427391052246,
+    "Wasserstein": 0.10541069006428551,
+    "A_distance": 1.007407407407407
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "ant-1.3",
+    "target": "synapse-1.2",
+    "DIS": 0.4869978086194303,
+    "weight": 0.5130021913805697,
+    "MMD": 0.008395671844482422,
+    "Wasserstein": 0.06585718203022521,
+    "A_distance": 0.6400000000000001
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "ivy-2.0",
+    "target": "synapse-1.2",
+    "DIS": 0.4974722222222222,
+    "weight": 0.5025277777777778,
+    "MMD": 0.0008813142776489258,
+    "Wasserstein": 0.032125212927100306,
+    "A_distance": 0.6900000000000004
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "jedit-4.1",
+    "target": "synapse-1.2",
+    "DIS": 0.5594444444444444,
+    "weight": 0.4405555555555556,
+    "MMD": 0.008918166160583496,
+    "Wasserstein": 0.06945424136040666,
+    "A_distance": 0.9199999999999999
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "log4j-1.0",
+    "target": "synapse-1.2",
+    "DIS": 0.7935000000000001,
+    "weight": 0.2064999999999999,
+    "MMD": 0.024850964546203613,
+    "Wasserstein": 0.10918798378307193,
+    "A_distance": 1.2148148148148152
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "tomcat",
+    "target": "synapse-1.2",
+    "DIS": 0.8254722222222222,
+    "weight": 0.17452777777777784,
+    "MMD": 0.001994013786315918,
+    "Wasserstein": 0.03700174964411937,
+    "A_distance": 1.3300000000000005
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "xalan-2.4",
+    "target": "synapse-1.2",
+    "DIS": 0.6509166666666666,
+    "weight": 0.3490833333333334,
+    "MMD": 0.012114167213439941,
+    "Wasserstein": 0.08229637250151006,
+    "A_distance": 0.9500000000000002
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "ant-1.3",
+    "target": "tomcat",
+    "DIS": 0.4615047479912344,
+    "weight": 0.5384952520087656,
+    "MMD": 0.009740471839904785,
+    "Wasserstein": 0.06289611985051834,
+    "A_distance": 0.7519999999999998
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "ivy-2.0",
+    "target": "tomcat",
+    "DIS": 0.5294444444444444,
+    "weight": 0.4705555555555556,
+    "MMD": 0.0008168220520019531,
+    "Wasserstein": 0.020455865000717326,
+    "A_distance": 0.6499999999999995
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "jedit-4.1",
+    "target": "tomcat",
+    "DIS": 0.5901666666666666,
+    "weight": 0.4098333333333334,
+    "MMD": 0.009540319442749023,
+    "Wasserstein": 0.07310100032226129,
+    "A_distance": 0.9400000000000004
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "log4j-1.0",
+    "target": "tomcat",
+    "DIS": 0.752125,
+    "weight": 0.24787499999999996,
+    "MMD": 0.02036440372467041,
+    "Wasserstein": 0.10746763168713586,
+    "A_distance": 1.1111111111111116
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "synapse-1.2",
+    "target": "tomcat",
+    "DIS": 0.8714166666666665,
+    "weight": 0.1285833333333335,
+    "MMD": 0.0019941329956054688,
+    "Wasserstein": 0.03700174964411937,
+    "A_distance": 1.4100000000000001
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "xalan-2.4",
+    "target": "tomcat",
+    "DIS": 0.5960833333333333,
+    "weight": 0.4039166666666667,
+    "MMD": 0.012461423873901367,
+    "Wasserstein": 0.08650363005678892,
+    "A_distance": 1.0199999999999996
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "ant-1.3",
+    "target": "xalan-2.4",
+    "DIS": 0.5661066471877283,
+    "weight": 0.4338933528122717,
+    "MMD": 0.012695908546447754,
+    "Wasserstein": 0.08259691655411688,
+    "A_distance": 0.96
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "ivy-2.0",
+    "target": "xalan-2.4",
+    "DIS": 0.5118055555555555,
+    "weight": 0.4881944444444445,
+    "MMD": 0.011995673179626465,
+    "Wasserstein": 0.08561666811694421,
+    "A_distance": 0.8699999999999997
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "jedit-4.1",
+    "target": "xalan-2.4",
+    "DIS": 0.27227777777777773,
+    "weight": 0.7277222222222223,
+    "MMD": 0.002005338668823242,
+    "Wasserstein": 0.035128538685627875,
+    "A_distance": 0.47999999999999954
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "log4j-1.0",
+    "target": "xalan-2.4",
+    "DIS": 0.6759375000000001,
+    "weight": 0.3240624999999999,
+    "MMD": 0.020873665809631348,
+    "Wasserstein": 0.10541069006428551,
+    "A_distance": 0.8888888888888888
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "synapse-1.2",
+    "target": "xalan-2.4",
+    "DIS": 0.6180833333333334,
+    "weight": 0.38191666666666657,
+    "MMD": 0.012114167213439941,
+    "Wasserstein": 0.08229637250151006,
+    "A_distance": 0.94
+  },
+  {
+    "dataset": "PROMISE",
+    "source": "tomcat",
+    "target": "xalan-2.4",
+    "DIS": 0.5845833333333333,
+    "weight": 0.41541666666666666,
+    "MMD": 0.012460827827453613,
+    "Wasserstein": 0.08650363005678892,
+    "A_distance": 0.8999999999999999
+  },
+  {
+    "dataset": "Kamei",
+    "source": "columba",
+    "target": "bugzilla",
+    "DIS": 0.9381666666666666,
+    "weight": 0.06183333333333341,
+    "MMD": 0.06805241107940674,
+    "Wasserstein": 0.16951255014154792,
+    "A_distance": 1.5300000000000002
+  },
+  {
+    "dataset": "Kamei",
+    "source": "postgres",
+    "target": "bugzilla",
+    "DIS": 0.8948333333333333,
+    "weight": 0.10516666666666674,
+    "MMD": 0.05872762203216553,
+    "Wasserstein": 0.15582284469185603,
+    "A_distance": 1.5100000000000002
+  },
+  {
+    "dataset": "Kamei",
+    "source": "bugzilla",
+    "target": "columba",
+    "DIS": 0.9235000000000001,
+    "weight": 0.0764999999999999,
+    "MMD": 0.06805503368377686,
+    "Wasserstein": 0.16951255014154792,
+    "A_distance": 1.46
+  },
+  {
+    "dataset": "Kamei",
+    "source": "postgres",
+    "target": "columba",
+    "DIS": 0.7126111111111111,
+    "weight": 0.2873888888888889,
+    "MMD": 0.0072754621505737305,
+    "Wasserstein": 0.05554513420171918,
+    "A_distance": 1.1600000000000001
+  },
+  {
+    "dataset": "Kamei",
+    "source": "bugzilla",
+    "target": "postgres",
+    "DIS": 0.9274444444444445,
+    "weight": 0.07255555555555548,
+    "MMD": 0.058730125427246094,
+    "Wasserstein": 0.15582284469185603,
+    "A_distance": 1.56
+  },
+  {
+    "dataset": "Kamei",
+    "source": "columba",
+    "target": "postgres",
+    "DIS": 0.763611111111111,
+    "weight": 0.23638888888888898,
+    "MMD": 0.007277250289916992,
+    "Wasserstein": 0.05554513420171918,
+    "A_distance": 1.1500000000000004
+  }
+]
