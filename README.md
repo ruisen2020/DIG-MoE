@@ -27,28 +27,26 @@ DIG-MoE/
 ├── README.md
 ├── requirements.txt
 ├── src/                    # Experiment scripts
-│   ├── experiment_sp_ablation.py       # Ablation study (Table 5)
-│   ├── experiment_sp_sensitivity.py    # Hyperparameter sensitivity (Fig 7)
-│   ├── experiment_sp_ntr.py            # Negative transfer rate (Table 6)
-│   ├── experiment_sp_effort.py         # Effort-aware evaluation
-│   ├── experiment_sp_granularity.py    # Gating granularity (Finding 2)
-│   ├── experiment_sp_noise.py          # Noise injection robustness
-│   ├── experiment_sp_gradient.py       # Gradient conflict analysis
-│   ├── experiment_sp_multi_clf.py      # Multi-classifier comparison
-│   ├── experiment_sp_multi_weight.py   # Weighting strategy comparison
-│   ├── experiment_sp_domain_gap.py     # Domain gap correlation
-│   ├── experiment_sp_tsne.py           # t-SNE visualization
-│   ├── experiment_sp_tuning.py         # Hyperparameter tuning
-│   ├── experiment_sp_tuning2.py        # Extended tuning
-│   ├── experiment_sp_variance.py       # Variance analysis
-│   ├── experiment_baselines_published.py  # Published baselines (Table 3)
-│   ├── experiment_additional_baselines.py # Additional baselines
-│   ├── experiment_more_baselines.py    # Extended baselines
-│   ├── experiment_moe.py              # MoE variants (V1-V4)
-│   ├── experiment_ablation_loo.py     # Leave-one-out ablation
-│   ├── experiment_shared_private.py   # Shared-Private architecture
-│   ├── experiment_statistical_tests.py # Wilcoxon + Cliff's delta
-│   └── experiment_scott_knott.py      # Scott-Knott ESD test
+│   ├── experiment_sp_ablation.py       # RQ1: Ablation study (Table 1-3)
+│   ├── experiment_sp_multi_weight.py   # RQ2: Weight function comparison (Table 4)
+│   ├── experiment_sp_sensitivity.py    # RQ2: Epsilon sensitivity (Table 5)
+│   ├── experiment_sp_tuning.py         # RQ3: Freeze point analysis (Table 6)
+│   ├── experiment_sp_tuning2.py        # RQ3: Extended freeze sweep
+│   ├── experiment_sp_domain_gap.py     # RQ3: Domain gap vs freeze (Table 6b)
+│   ├── experiment_sp_effort.py         # RQ5: Effort-aware evaluation
+│   ├── experiment_effort_aware_e1.py   # RQ5: Full effort-aware (Table 8a)
+│   ├── experiment_sp_ntr.py            # RQ6: Negative transfer rate (Table 8b)
+│   ├── experiment_sp_noise.py          # RQ6: Noise injection robustness (Table 8c)
+│   ├── experiment_sp_gradient.py       # RQ8: Gradient conflict analysis (Table 9)
+│   ├── experiment_sp_granularity.py    # RQ9: Gating granularity (Table 10)
+│   ├── experiment_sp_multi_clf.py      # RQ11: Multi-classifier validation (Table 12)
+│   ├── experiment_e2_sensitivity.py    # RQ12: Hyperparameter sensitivity (Table 13)
+│   ├── experiment_e4_cross_family.py   # RQ14: Cross-family transfer (Table 15)
+│   ├── experiment_sp_tsne.py           # t-SNE visualization (Fig 13-14)
+│   ├── experiment_baselines_published.py  # Published baselines reproduction
+│   ├── experiment_more_baselines.py    # Transfer learning baselines
+│   ├── experiment_moe.py              # MoE variants V1-V4 (Indep-MoE)
+│   └── experiment_statistical_tests.py # Wilcoxon signed-rank + Cliff's delta
 ├── data/
 │   └── paper25/            # 25 project datasets (CSV)
 ├── results/                # Experiment results (CSV/JSON)
