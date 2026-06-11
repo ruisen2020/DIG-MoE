@@ -97,19 +97,6 @@ python src/experiment_statistical_tests.py
 - scikit-learn >= 1.0
 - NumPy, SciPy
 
-## Citation
-
-If you use this code, please cite:
-
-```bibtex
-@article{gao2026digmoe,
-  title={DIG-MoE: A Domain-Indistinguishability Gated Mixture-of-Experts for Intelligent Multi-Source Transfer in Cross-Project Defect Prediction},
-  author={Gao, Xinxiang and Feng, Tie and Hu, Tao and Kang, Hui and Fan, Bowen},
-  journal={Expert Systems with Applications},
-  year={2026}
-}
-```
-
 ## License
 
 This project is released for academic research purposes.
